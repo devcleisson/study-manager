@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 200 25% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 200 25% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 25% 12%;
+    --primary: 174 70% 29%;
+    --primary-foreground: 168 60% 97%;
+    --secondary: 168 30% 93%;
+    --secondary-foreground: 174 60% 18%;
+    --muted: 40 15% 94%;
+    --muted-foreground: 200 12% 42%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 30 80% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 12% 88%;
+    --input: 40 12% 86%;
+    --ring: 174 70% 29%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 200 30% 8%;
+    --foreground: 168 20% 92%;
+    --card: 200 28% 11%;
+    --card-foreground: 168 20% 92%;
+    --popover: 200 28% 11%;
+    --popover-foreground: 168 20% 92%;
+    --primary: 172 66% 50%;
+    --primary-foreground: 200 40% 8%;
+    --secondary: 196 25% 18%;
+    --secondary-foreground: 168 30% 90%;
+    --muted: 200 22% 15%;
+    --muted-foreground: 190 12% 62%;
+    --accent: 40 92% 55%;
+    --accent-foreground: 30 80% 10%;
+    --destructive: 0 62% 52%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 198 20% 20%;
+    --input: 198 20% 22%;
+    --ring: 172 66% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
